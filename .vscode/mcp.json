@@ -1,0 +1,10 @@
+{
+  "servers": {
+    "book-rag": {
+      "type": "stdio",
+      "command": "npm",
+      "args": ["run", "server"],
+      "cwd": "${workspaceFolder}"
+    }
+  }
+}

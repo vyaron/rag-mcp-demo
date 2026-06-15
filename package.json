@@ -1,0 +1,22 @@
+{
+  "name": "rag-mcp-demo",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "ingest": "tsx ingest.ts",
+    "server": "tsx server.ts",
+    "query": "tsx query.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "dotenv": "^16.6.1",
+    "mongodb": "^6.0.0",
+    "openai": "^4.0.0",
+    "pptxgenjs": "^4.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
